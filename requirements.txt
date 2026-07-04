@@ -3,11 +3,16 @@
 # HTTP client
 httpx>=0.25.0
 
-# Browser automation for generic crawler
+# Browser automation for generic crawler & auto-apply
 playwright>=1.40.0
 
 # YAML parsing
 pyyaml>=6.0
 
-# Type hints (included in Python 3.9+)
-# typing-extensions>=4.0.0
+# --- Auto-Apply Dependencies ---
+
+# LLM providers (optional - install one or both)
+anthropic>=0.40.0
+# openai>=1.0.0
+
+# Database (SQLite is stdlib, no extra dep needed)

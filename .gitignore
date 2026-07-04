@@ -42,6 +42,12 @@ job_results/
 companies_registry.json
 *.log
 
+# Auto-apply data
+data/
+config/resume.pdf
+config/profiles/*/apply_profile.yaml
+!config/profiles/default/apply_profile.yaml
+
 # Personal profiles (keep default only in repo)
 config/profiles/Ming/
 config/profiles/Yaxi/

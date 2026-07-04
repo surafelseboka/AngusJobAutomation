@@ -1,0 +1,47 @@
+# Argus Auto-Apply Profile — Surafel Seboka
+
+# Personal Information
+first_name: "Surafel"
+last_name: "Seboka"
+email: "surafeldev0@gmail.com"
+phone: "+1 206-489-9618"
+
+# Online Profiles
+linkedin_url: "https://linkedin.com/in/sseboka"
+github_url: ""
+portfolio_url: ""
+
+# Location
+city: "Bellevue"
+state: "WA"
+country: "United States"
+
+# Resume (place your PDF here — convert from docx if needed)
+# Run: libreoffice --headless --convert-to pdf ~/Downloads/surafel-resume_2*.docx --outdir config/
+resume_path: "config/resume.pdf"
+
+# Work Authorization
+authorized_to_work: true
+requires_sponsorship: false
+
+# Demographics (optional - leave blank to skip EEO questions)
+gender: ""
+race_ethnicity: ""
+veteran_status: ""
+disability_status: ""
+
+# Common Application Fields
+years_of_experience: "5"
+highest_education: "Bachelor's in Computer Science"
+desired_salary: ""
+available_start_date: "2 weeks"
+willing_to_relocate: true
+
+# Custom Q&A
+custom_answers:
+  "how did you hear": "Company career page"
+  "why do you want to work": ""
+  "willing to relocate": "Yes"
+  "background check": "Yes"
+  "start date": "2 weeks notice"
+  "programming languages": "Python, Java, JavaScript, TypeScript, C#, Go, R, SQL"

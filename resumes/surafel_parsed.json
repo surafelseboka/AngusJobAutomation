@@ -1,0 +1,247 @@
+{
+  "name": "Surafel Seboka",
+  "email": "Surafeldev0@gmail.com",
+  "phone": "+1 206-489-9618",
+  "location": "Bellevue, WA",
+  "linkedin": "linkedin.com/in/sseboka",
+  "github": "",
+  "website": "",
+  "summary": "",
+  "skills": [
+    {
+      "name": "python",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "java",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "javascript",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "typescript",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "c#",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "go",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "r",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "sql",
+      "category": "programming",
+      "proficiency": ""
+    },
+    {
+      "name": "react",
+      "category": "framework",
+      "proficiency": ""
+    },
+    {
+      "name": "spring",
+      "category": "framework",
+      "proficiency": ""
+    },
+    {
+      "name": "node.js",
+      "category": "framework",
+      "proficiency": ""
+    },
+    {
+      "name": "kafka",
+      "category": "framework",
+      "proficiency": ""
+    },
+    {
+      "name": "aws",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "azure",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "docker",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "kubernetes",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "cloudformation",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "jenkins",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "ci/cd",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "lambda",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "ec2",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "s3",
+      "category": "cloud",
+      "proficiency": ""
+    },
+    {
+      "name": "nosql",
+      "category": "data",
+      "proficiency": ""
+    },
+    {
+      "name": "mongodb",
+      "category": "data",
+      "proficiency": ""
+    },
+    {
+      "name": "generative ai",
+      "category": "ml_ai",
+      "proficiency": ""
+    },
+    {
+      "name": "llm",
+      "category": "ml_ai",
+      "proficiency": ""
+    },
+    {
+      "name": "gpt",
+      "category": "ml_ai",
+      "proficiency": ""
+    },
+    {
+      "name": "rag",
+      "category": "ml_ai",
+      "proficiency": ""
+    },
+    {
+      "name": "agile",
+      "category": "soft_skill",
+      "proficiency": ""
+    },
+    {
+      "name": "scrum",
+      "category": "soft_skill",
+      "proficiency": ""
+    }
+  ],
+  "experience": [
+    {
+      "company": "Amazon",
+      "title": "Software Engineer 2",
+      "start_date": "Sep 2025",
+      "end_date": "Present",
+      "location": "Bellevue, WA",
+      "description": "",
+      "highlights": [
+        "Owned end-to-end delivery of an internal self-service template management platform, designing and implementing React (TypeScript) UIs, Node.js APIs, and AWS CDK infrastructure that enabled multiple engineering teams to upload, version, and securely deploy document-generation templates across 2 AWS regions",
+        "Leveraged Amazon Q and internal AI tools to accelerate development velocity by 40%, implementing LLM powered code generation and automated documentation for the template management platform, while integrating generative AI capabilities for dynamic template content generation that reduced manual template creation time from hours to minutes",
+        "Raised the bar on security and operational excellence by fixing 4 critical IAM/KMS issues, enforcing least-privilege Lambda S3 access, and implementing CloudWatch metrics and alarms, resulting in zero post-launch incidents",
+        "Onboarded 2 key services, an Open Telemetry based observability platform enabling end-to-end tracing across Demand and Execution domains using loosely link capability with business IDs and timestamps.",
+        "Designed and built service integration packages with Lambda Extension Layer support, reducing onboarding effort to under 3 days per service: established foundation for automated ticket triaging and cross-domain issue correlation.",
+        "Improved release confidence by delivering 1,000+ lines of production code with 99%+ unit coverage and a 100% passing E2E test suite integrated into CI/CD across 3 repositories"
+      ]
+    },
+    {
+      "company": "Blue Origin",
+      "title": "Software Engineer 2",
+      "start_date": "August 2025",
+      "end_date": "September 2025",
+      "location": "Seattle, WA",
+      "description": "",
+      "highlights": [
+        "Led design and comprehensive project requirement analysis for a new microservices initiative supporting mission control systems integration.",
+        "Built initial Java/Spring Boot packages and REST API frameworks establishing foundation for team development.",
+        "Integrated LLM capabilities into mission control system requirements analysis, utilizing AI powered documentation generation to accelerate technical specification creation and stakeholder requirement gathering by 30%",
+        "Collaborated with stakeholders to refine requirements and establish technical specifications for project roadmap."
+      ]
+    },
+    {
+      "company": "Ryder Inc",
+      "title": "Software Engineer",
+      "start_date": "August 2023",
+      "end_date": "August 2025",
+      "location": "Seattle, WA",
+      "description": "",
+      "highlights": [
+        "Spearheaded modernization of 40+ legacy enterprise applications, achieving 35% performance improvement and 99.9% uptime while reducing maintenance costs by 40%.",
+        "Engineered and implemented automated CI/CD pipelines, resulting in 60% faster deployment times and successful cloud migration with zero data loss.",
+        "Led technical debt reduction initiatives, improving system efficiency by 45% while maintaining continuous production availability."
+      ]
+    },
+    {
+      "company": "Toyota North America",
+      "title": "Software Engineer",
+      "start_date": "June 2022",
+      "end_date": "August 2023",
+      "location": "Dallas, Texas",
+      "description": "",
+      "highlights": [
+        "Built and maintained scalable microservices using Spring Boot and Docker, deployed via AWS ECS/EKS, supporting over 10,000+ concurrent users with 99.9% uptime across enterprise and automotive platforms.",
+        "Designed real-time event-driven systems with Apache Kafka and AWS MSK, processing over 1 million messages/day for vehicle telemetry and backend communication.",
+        "Optimized NoSQL databases including MongoDB, improving query performance by 45% and enabling low-latency access to vehicle and user data."
+      ]
+    },
+    {
+      "company": "Verizon Connect",
+      "title": "Software Engineer",
+      "start_date": "November 2020",
+      "end_date": "June 2022",
+      "location": "Seattle, WA",
+      "description": "",
+      "highlights": [
+        "Maintained backend microservices for 5G network systems, supporting 100K+ connected devices with provisioning and configuration tasks.",
+        "Developed and tested 5+ RESTful APIs and supported Kafka-based workflows processing 200K+ events/day.",
+        "Contributed to CI/CD pipeline improvements, increasing team deployment speed by 15%.",
+        "Participated in Agile ceremonies and collaborated with senior engineers on system optimization and reliability initiatives."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Bachelor of Science in Computer Science and Systems with Minor in Mathematics",
+      "degree": "Bachelor of Science in Computer Science and Systems with Minor in Mathematics",
+      "field_of_study": "",
+      "start_date": "",
+      "end_date": "2020",
+      "gpa": "",
+      "honors": ""
+    }
+  ],
+  "certifications": [],
+  "raw_text": "Surafel Seboka\n+1 206-489-9618 \u2022 Surafeldev0@gmail.com \u2022 linkedin.com/in/sseboka\nEXPERIENCE\nSoftware Engineer 2\nAmazon, Bellevue, WA | Sep 2025 \u2013 Present\nOwned end-to-end delivery of an internal self-service template management platform, designing and implementing React (TypeScript) UIs, Node.js APIs, and AWS CDK infrastructure that enabled multiple engineering teams to upload, version, and securely deploy document-generation templates across 2 AWS regions\nLeveraged Amazon Q and internal AI tools to accelerate development velocity by 40%, implementing LLM powered code generation and automated documentation for the template management platform, while integrating generative AI capabilities for dynamic template content generation that reduced manual template creation time from hours to minutes\nRaised the bar on security and operational excellence by fixing 4 critical IAM/KMS issues, enforcing least-privilege Lambda S3 access, and implementing CloudWatch metrics and alarms, resulting in zero post-launch incidents\nOnboarded 2 key services, an Open Telemetry based observability platform enabling end-to-end tracing across Demand and Execution domains using loosely link capability with business IDs and timestamps.\nDesigned and built service integration packages with Lambda Extension Layer support, reducing onboarding effort to under 3 days per service: established foundation for automated ticket triaging and cross-domain issue correlation.\nImproved release confidence by delivering 1,000+ lines of production code with 99%+ unit coverage and a 100% passing E2E test suite integrated into CI/CD across 3 repositories\nTechnology Stack: Java, TypeScript, Open Telemetry, Aws Q, LLM Integration, AWS (Lambda, Step Functions, S3, DynamoDB, CloudWatch, CodePipeline)\nSoftware Engineer 2\nBlue Origin, Seattle, WA | August 2025 - September 2025\nLed design and comprehensive project requirement analysis for a new microservices initiative supporting mission control systems integration.\nBuilt initial Java/Spring Boot packages and REST API frameworks establishing foundation for team development.\nIntegrated LLM capabilities into mission control system requirements analysis, utilizing AI powered documentation generation to accelerate technical specification creation and stakeholder requirement gathering by 30%\nCollaborated with stakeholders to refine requirements and establish technical specifications for project roadmap.\nTechnology Stack: Java, Spring Boot, REST APIs, AWS (EC2, S3, Lambda, CloudFormation), LLM integration, Docker, Jenkins, Git, CI/CD\nSoftware Engineer\nRyder Inc, Seattle, WA | August 2023 - August 2025\nSpearheaded modernization of 40+ legacy enterprise applications, achieving 35% performance improvement and 99.9% uptime while reducing maintenance costs by 40%.\nEngineered and implemented automated CI/CD pipelines, resulting in 60% faster deployment times and successful cloud migration with zero data loss.\nLed technical debt reduction initiatives, improving system efficiency by 45% while maintaining continuous production availability.\nTechnology Stack: Java, Spring Boot, C#, .NET, AWS (EC2, S3, Lambda, CloudFormation), Azure (VM, Blob Storage, Functions), Jenkins, Docker, Kubernetes\nSoftware Engineer\nToyota North America, Dallas, Texas | June 2022 - August 2023\nBuilt and maintained scalable microservices using Spring Boot and Docker, deployed via AWS ECS/EKS, supporting over 10,000+ concurrent users with 99.9% uptime across enterprise and automotive platforms.\nDesigned real-time event-driven systems with Apache Kafka and AWS MSK, processing over 1 million messages/day for vehicle telemetry and backend communication.\nOptimized NoSQL databases including MongoDB, improving query performance by 45% and enabling low-latency access to vehicle and user data.\nTechnology Stack: Java, Spring Boot, Microservices, Apache Kafka, MongoDB, Docker, AWS (ECS, EKS, MSK, Lambda, S3, EC2, CloudWatch), REST APIs, Git, CI/CD\nSoftware Engineer\nVerizon Connect, Seattle, WA | November 2020 - June 2022\nMaintained backend microservices for 5G network systems, supporting 100K+ connected devices with provisioning and configuration tasks.\nDeveloped and tested 5+ RESTful APIs and supported Kafka-based workflows processing 200K+ events/day.\nContributed to CI/CD pipeline improvements, increasing team deployment speed by 15%.\nParticipated in Agile ceremonies and collaborated with senior engineers on system optimization and reliability initiatives.\nTechnology Stack: Java, Spring Boot, REST APIs, Apache Kafka, Docker, Jenkins, Git, SQL, Postman, JUnit, Agile/Scrum\nEDUCATION\nBachelor of Science in Computer Science and Systems with Minor in Mathematics | University of Washington | 2020\nTECHNICAL SKILLS\nProgramming Languages: Java, C#, Python, JavaScript/TypeScript\nBack End Frameworks: Spring Boot, Node.js, .NET, REST APIs, Microservices\nFront End Frameworks: React, Typescript \nAI Integration: Amazon Q, GitHub Copilot, LLM API integration, Prompt Engineering, Generative AI services\nCloud & DevOps: AWS (EC2, S3, Lambda, ECS, EKS, MSK, CloudFormation, CloudWatch), Azure (VM, Blob Storage, Functions), Docker, Kubernetes, Jenkins, CI/CD\nData & Messaging: Apache Kafka, MongoDB, SQL, NoSQL, Event-Driven Architecture\nTools & Methodologies: Swagger, Postman, API Gateway, Git, Agile/Scrum, Object-Oriented Programming, Functional Programming, GPT/Copilot\nTesting & Quality: JUnit, Cypress, E2E Testing, Unit Testing(99%+ coverage), Postman, Troubleshooting "
+}

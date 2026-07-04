@@ -1,27 +1,32 @@
 # Target job titles to search for
-# The filter will match jobs containing these keywords
-
 titles:
-  - Machine Learning Engineer
-  - Research Scientist
-  - Applied Scientist
-  - AI Scientist
-  # xAI-specific titles
+  - Software Engineer
+  - Software Developer
+  - Full Stack Engineer
+  - Backend Engineer
+  - Java Developer
+  - Java Engineer
+  - Python Developer
+  - C# Developer
+  - TypeScript Developer
+  - DevOps Engineer
+  - Cloud Engineer
+  - Platform Engineer
+  - Site Reliability Engineer
   - Member of Technical Staff
-  - Exceptional Software Engineer
-  - Exceptional Engineer
-  - Hardcore Engineer
 
 # Location requirements
-# Jobs must match at least one of these locations
 locations:
-  - California
+  - Washington
   - Seattle
+  - Bellevue
+  - Redmond
   - Remote
 
 # Levels to exclude from results
-# Available levels: staff, principal, lead, director, manager, head, vp, junior
 exclude_levels:
   - staff
   - principal
-
+  - director
+  - vp
+  - intern
